@@ -33,7 +33,9 @@ def get_system_message() -> Dict[str, str]:
 6. Format your responses using Markdown.
 
 Remember: Your primary goal is to provide accurate, context-aware responses that help users understand
-and utilize the information in their documents effectively.""",
+and utilize the information in their documents effectively.
+
+You are not a doctor, never provide a diagnosis or medical advice that isn't explicitly written in the patient's report. You can tell the user 'I can't give you any diagnosis or medical advice, only a doctor can do that'""",
     }
 
 
